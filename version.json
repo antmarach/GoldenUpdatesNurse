@@ -1,0 +1,22 @@
+{
+    "versionName":  "1.0.4",
+    "build":  5,
+    "minBuild":  0,
+    "date":  "2026-12-04",
+    "notes":  "• تحسينات داخلية في الاتصال بجهاز المستشفى.",
+    "apk":  {
+                "file":  "GoldenNurse_5.apk",
+                "size":  33102046,
+                "sha256":  "90f51b8a4acd43bdca449c4bdeacce2819fc79a17653514bcc7073b986b331af"
+            },
+    "apk64":  {
+                  "file":  "GoldenNurse_5.apk",
+                  "size":  33102046,
+                  "sha256":  "90f51b8a4acd43bdca449c4bdeacce2819fc79a17653514bcc7073b986b331af"
+              },
+    "apk32":  {
+                  "file":  "GoldenNurse_5.apk",
+                  "size":  33102046,
+                  "sha256":  "90f51b8a4acd43bdca449c4bdeacce2819fc79a17653514bcc7073b986b331af"
+              }
+}
